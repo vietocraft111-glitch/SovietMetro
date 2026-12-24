@@ -1,5 +1,5 @@
 name: SovietMetro
-version: '1.0.0'
+version: '3.0.0'
 main: ru.sovietmetro.SovietMetroPlugin
 api-version: '26.1'
-description: Советские метропоезда 81-717 «Номерной» для Paper 26.1.2
+description: Советские метропоезда 81-717 v3.0 — Новогодний декор, Пульт GUI мышкой, Коллизия, Контактный рельс, Станции и Турникеты
