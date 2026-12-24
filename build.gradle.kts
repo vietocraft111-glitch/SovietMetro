@@ -11,5 +11,5 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:26.1.2.build.62-stable")
 }
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+    toolchain.languageVersion.set(JavaLanguageVersion.of(25))
 }
