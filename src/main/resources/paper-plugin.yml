@@ -1,0 +1,5 @@
+name: SovietMetro
+version: '1.0.0'
+main: ru.sovietmetro.SovietMetroPlugin
+api-version: '26.1'
+description: Советские метропоезда 81-717 «Номерной» для Paper 26.1.2
